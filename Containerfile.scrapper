@@ -6,7 +6,7 @@ SHELL ["/bin/ash", "-eo", "pipefail", "-c"]
 
 RUN apk add --no-cache \
     bash=5.3-r15 \
-    curl=8.23.0-r4 \
+    curl=8.23.0-r5 \
     ca-certificates-bundle=20261020-r1 \
     libatomic=16.2.0-r5 \
     libstdc++=16.2.0-r5 \
@@ -50,7 +50,7 @@ RUN apk add --no-cache \
     ca-certificates-bundle=20261020-r1 \
     libatomic=16.2.0-r5 \
     libstdc++=16.2.0-r5 \
-    libudev=262.2-r2 \
+    libudev=262.2-r3 \
     shadow=4.20.4-r0
 
 RUN mkdir -p /usr/local/bin /home/node/.cache /home/node/.local/share \
