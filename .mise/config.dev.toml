@@ -1,6 +1,6 @@
 [tools]
 'aqua:nektos/act' = '0.2.99'
-'npm:@devcontainers/cli' = '0.91.0'
+'npm:@devcontainers/cli' = '0.92.0'
 
 [env]
 FNOX_PROFILE = '{% if env.FNOX_PROFILE %}{{ env.FNOX_PROFILE }},{% endif %}github-local-renovate'

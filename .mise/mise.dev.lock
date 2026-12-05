@@ -50,6 +50,6 @@ url_api = "https://api.github.com/repos/nektos/act/releases/assets/802523740"
 provenance = "github-attestations"
 
 [[tools."npm:@devcontainers/cli"]]
-version = "0.91.0"
+version = "0.92.0"
 backend = "npm:@devcontainers/cli"
-specifiers = ["0.91.0"]
+specifiers = ["0.92.0"]
