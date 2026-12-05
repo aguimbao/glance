@@ -7,7 +7,7 @@ SHELL ["/bin/ash", "-eo", "pipefail", "-c"]
 RUN apk add --no-cache \
     bash=5.3-r15 \
     curl=8.23.0-r5 \
-    ca-certificates-bundle=20261020-r1 \
+    ca-certificates-bundle=20261118-r0 \
     libatomic=16.2.0-r5 \
     libstdc++=16.2.0-r5 \
     shadow=4.20.4-r0
@@ -47,7 +47,7 @@ LABEL org.opencontainers.image.title="glance-scrapper" \
 USER 0:0
 
 RUN apk add --no-cache \
-    ca-certificates-bundle=20261020-r1 \
+    ca-certificates-bundle=20261118-r0 \
     libatomic=16.2.0-r5 \
     libstdc++=16.2.0-r5 \
     libudev=262.2-r3 \
