@@ -3,30 +3,30 @@
 lockfile_version = 3
 
 [[tools."aqua:jdx/pitchfork"]]
-version = "2.36.0"
+version = "2.37.0"
 backend = "aqua:jdx/pitchfork"
-specifiers = ["2.36.0"]
+specifiers = ["2.37.0"]
 
 [tools."aqua:jdx/pitchfork"."platforms.linux-arm64"]
-checksum = "sha256:02cabdcf64dfd91d638364d961fa92cfe1005f12038c11ef56352d63781748c5"
+checksum = "sha256:485ba152a23827e294b71823f82c569671106c88f922cf36a120cef62b8d3213"
 checksum_source = "mise-versions"
-url = "https://github.com/jdx/pitchfork/releases/download/v2.36.0/pitchfork-aarch64-unknown-linux-gnu.tar.gz"
-url_api = "https://api.github.com/repos/jdx/pitchfork/releases/assets/774056757"
+url = "https://github.com/jdx/pitchfork/releases/download/v2.37.0/pitchfork-aarch64-unknown-linux-gnu.tar.gz"
+url_api = "https://api.github.com/repos/jdx/pitchfork/releases/assets/814850810"
 
 [tools."aqua:jdx/pitchfork"."platforms.linux-x64"]
-checksum = "sha256:55e12b9467d86d9aeda468e586d603a2107962de0305dc92c9fe84b7a3b35a17"
+checksum = "sha256:23d37cd1d64ec790ff0f4eb76891016337964b09cede5640980af558ab33d455"
 checksum_source = "mise-versions"
-url = "https://github.com/jdx/pitchfork/releases/download/v2.36.0/pitchfork-x86_64-unknown-linux-gnu.tar.gz"
-url_api = "https://api.github.com/repos/jdx/pitchfork/releases/assets/774054238"
+url = "https://github.com/jdx/pitchfork/releases/download/v2.37.0/pitchfork-x86_64-unknown-linux-gnu.tar.gz"
+url_api = "https://api.github.com/repos/jdx/pitchfork/releases/assets/814849237"
 
 [tools."aqua:jdx/pitchfork"."platforms.macos-arm64"]
-checksum = "sha256:f85a855e814dd5918ea955d934594b2d3703fd066c087bf6bb5add97d59daee4"
+checksum = "sha256:5bc92ada4d1e6c2055b73929ddf1eb8f2cbef9ff6d303555ca244be5310bfa41"
 checksum_source = "mise-versions"
-url = "https://github.com/jdx/pitchfork/releases/download/v2.36.0/pitchfork-aarch64-apple-darwin.tar.gz"
-url_api = "https://api.github.com/repos/jdx/pitchfork/releases/assets/774065297"
+url = "https://github.com/jdx/pitchfork/releases/download/v2.37.0/pitchfork-aarch64-apple-darwin.tar.gz"
+url_api = "https://api.github.com/repos/jdx/pitchfork/releases/assets/814870422"
 
 [tools."aqua:jdx/pitchfork"."platforms.windows-x64"]
-checksum = "sha256:b3524ea7de1bfc1b97964c24201207679e31ad74fc1c518c4575ee47c1e5e5e2"
+checksum = "sha256:f5c4dc322593d8b345023a0c2605eb38ecfbacbd1eac4b7caff82def882065e0"
 checksum_source = "mise-versions"
-url = "https://github.com/jdx/pitchfork/releases/download/v2.36.0/pitchfork-x86_64-pc-windows-msvc.zip"
-url_api = "https://api.github.com/repos/jdx/pitchfork/releases/assets/774068975"
+url = "https://github.com/jdx/pitchfork/releases/download/v2.37.0/pitchfork-x86_64-pc-windows-msvc.zip"
+url_api = "https://api.github.com/repos/jdx/pitchfork/releases/assets/814873791"
