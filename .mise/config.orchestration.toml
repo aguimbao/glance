@@ -1,5 +1,5 @@
 [tools]
-'aqua:jdx/pitchfork' = '2.37.0'
+'aqua:jdx/pitchfork' = '2.38.0'
 
 [tasks.up]
 description = 'Create stack resources and start daemons via pitchfork. Supports build and test isolation'
