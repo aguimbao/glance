@@ -10,7 +10,7 @@ RUN apk add --no-cache \
     ca-certificates-bundle=20261020-r1 \
     libatomic=16.2.0-r5 \
     libstdc++=16.2.0-r5 \
-    shadow=4.20.4-r0
+    shadow=4.20.5-r0
 
 RUN mkdir -p /usr/local/bin /home/node/.cache /home/node/.local/share \
     && groupadd -g 1000 node \
@@ -51,7 +51,7 @@ RUN apk add --no-cache \
     libatomic=16.2.0-r5 \
     libstdc++=16.2.0-r5 \
     libudev=262.2-r3 \
-    shadow=4.20.4-r0
+    shadow=4.20.5-r0
 
 RUN mkdir -p /usr/local/bin /home/node/.cache /home/node/.local/share \
     && groupadd -g 1000 node \
