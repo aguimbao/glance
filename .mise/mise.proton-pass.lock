@@ -3,48 +3,48 @@
 lockfile_version = 3
 
 [[tools."aqua:protonpass/pass-cli"]]
-version = "2.8.1"
+version = "2.8.2"
 backend = "aqua:protonpass/pass-cli"
-specifiers = ["2.8.1"]
+specifiers = ["2.8.2"]
 
 [tools."aqua:protonpass/pass-cli"."platforms.linux-arm64"]
-checksum = "sha256:b60f6c9dc65fe4a2ce3fab3b0cddf1832d902e3422d554f55549df4e1fe88a56"
+checksum = "sha256:ea1b91740b65e153b5bda44b1b30fab7a8a98af8be24c290cb2fcd688918e1b1"
 checksum_source = "mise-versions"
-url = "https://github.com/protonpass/pass-cli/releases/download/2.8.1/pass-cli-linux-aarch64"
-url_api = "https://api.github.com/repos/protonpass/pass-cli/releases/assets/832405300"
+url = "https://github.com/protonpass/pass-cli/releases/download/2.8.2/pass-cli-linux-aarch64"
+url_api = "https://api.github.com/repos/protonpass/pass-cli/releases/assets/895298410"
 
 [tools."aqua:protonpass/pass-cli"."platforms.linux-arm64-musl"]
-checksum = "sha256:b60f6c9dc65fe4a2ce3fab3b0cddf1832d902e3422d554f55549df4e1fe88a56"
+checksum = "sha256:ea1b91740b65e153b5bda44b1b30fab7a8a98af8be24c290cb2fcd688918e1b1"
 checksum_source = "mise-versions"
-url = "https://github.com/protonpass/pass-cli/releases/download/2.8.1/pass-cli-linux-aarch64"
-url_api = "https://api.github.com/repos/protonpass/pass-cli/releases/assets/832405300"
+url = "https://github.com/protonpass/pass-cli/releases/download/2.8.2/pass-cli-linux-aarch64"
+url_api = "https://api.github.com/repos/protonpass/pass-cli/releases/assets/895298410"
 
 [tools."aqua:protonpass/pass-cli"."platforms.linux-x64"]
-checksum = "sha256:d7589cee24326cb8cf839636e979afcfcbbe6518ac6c8d5d903ec613104b1bfe"
+checksum = "sha256:c23dd5acb5acbc66a6a19741c2e3f36080e949c2e753e23ecf4ced95b8cbe555"
 checksum_source = "mise-versions"
-url = "https://github.com/protonpass/pass-cli/releases/download/2.8.1/pass-cli-linux-x86_64"
-url_api = "https://api.github.com/repos/protonpass/pass-cli/releases/assets/832405291"
+url = "https://github.com/protonpass/pass-cli/releases/download/2.8.2/pass-cli-linux-x86_64"
+url_api = "https://api.github.com/repos/protonpass/pass-cli/releases/assets/895298403"
 
 [tools."aqua:protonpass/pass-cli"."platforms.linux-x64-musl"]
-checksum = "sha256:d7589cee24326cb8cf839636e979afcfcbbe6518ac6c8d5d903ec613104b1bfe"
+checksum = "sha256:c23dd5acb5acbc66a6a19741c2e3f36080e949c2e753e23ecf4ced95b8cbe555"
 checksum_source = "mise-versions"
-url = "https://github.com/protonpass/pass-cli/releases/download/2.8.1/pass-cli-linux-x86_64"
-url_api = "https://api.github.com/repos/protonpass/pass-cli/releases/assets/832405291"
+url = "https://github.com/protonpass/pass-cli/releases/download/2.8.2/pass-cli-linux-x86_64"
+url_api = "https://api.github.com/repos/protonpass/pass-cli/releases/assets/895298403"
 
 [tools."aqua:protonpass/pass-cli"."platforms.macos-arm64"]
-checksum = "sha256:dd601161729ab9df322168da17da8e17d348a5cd8d4d681d938fe36a4dff938b"
+checksum = "sha256:2b1d382eb991326ade5fe34ce636e3f039332f9f50b0f5c16263633f47bbcdc9"
 checksum_source = "mise-versions"
-url = "https://github.com/protonpass/pass-cli/releases/download/2.8.1/pass-cli-macos-aarch64"
-url_api = "https://api.github.com/repos/protonpass/pass-cli/releases/assets/832405335"
+url = "https://github.com/protonpass/pass-cli/releases/download/2.8.2/pass-cli-macos-aarch64"
+url_api = "https://api.github.com/repos/protonpass/pass-cli/releases/assets/895298503"
 
 [tools."aqua:protonpass/pass-cli"."platforms.macos-x64"]
-checksum = "sha256:c5961c822ea34aecc1d4a2443a3f905d4b7197a7196f4df00b75b24605b4b5ee"
+checksum = "sha256:f269a7097bb7564f7b5fd00871a12a60791fba5af113d8e47c952531b544b5cc"
 checksum_source = "mise-versions"
-url = "https://github.com/protonpass/pass-cli/releases/download/2.8.1/pass-cli-macos-x86_64"
-url_api = "https://api.github.com/repos/protonpass/pass-cli/releases/assets/832405299"
+url = "https://github.com/protonpass/pass-cli/releases/download/2.8.2/pass-cli-macos-x86_64"
+url_api = "https://api.github.com/repos/protonpass/pass-cli/releases/assets/895298414"
 
 [tools."aqua:protonpass/pass-cli"."platforms.windows-x64"]
-checksum = "sha256:69887d1338788cfa522381b31d0770e57d96dcbe541eaa61c3831914ed2fbd67"
+checksum = "sha256:56601543582d0b8bc60f2296975b0b03b0f5a3df73eff6c4bbe84be3cfac7bc4"
 checksum_source = "mise-versions"
-url = "https://github.com/protonpass/pass-cli/releases/download/2.8.1/pass-cli-windows-x86_64.zip"
-url_api = "https://api.github.com/repos/protonpass/pass-cli/releases/assets/832405430"
+url = "https://github.com/protonpass/pass-cli/releases/download/2.8.2/pass-cli-windows-x86_64.zip"
+url_api = "https://api.github.com/repos/protonpass/pass-cli/releases/assets/895298666"
