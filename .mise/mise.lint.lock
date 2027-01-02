@@ -498,9 +498,10 @@ backend = "npm:markdownlint-cli2"
 specifiers = ["0.24.2"]
 
 [[tools."npm:renovate"]]
-version = "44.257.9"
+version = "45.61.1"
+aube = { path = "locks/mise.lint/npm-renovate/45.61.1~cef60b42", digest = "sha256:e30016a525f2d9f56273d3cfb24587f8a334092ab0e4c641846450a7331f8f35" }
 backend = "npm:renovate"
-specifiers = ["44.257.9"]
+specifiers = ["45.61.1"]
 
 [tools."npm:renovate".options]
 bun_args = "--trust"
