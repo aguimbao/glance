@@ -3,48 +3,48 @@
 lockfile_version = 3
 
 [[tools."aqua:jdx/fnox"]]
-version = "1.54.0"
+version = "1.60.0"
 backend = "aqua:jdx/fnox"
-specifiers = ["1.54.0"]
+specifiers = ["1.60.0"]
 
 [tools."aqua:jdx/fnox"."platforms.linux-arm64"]
-checksum = "sha256:6f107f635092a8757dced7d473c6a746e947f2137717dc23d6414caa058e66b2"
+checksum = "sha256:91bd081a110cc797e38f676df34e24492bc4317baeddbcddf4617f35f6099229"
 checksum_source = "mise-versions"
-url = "https://github.com/jdx/fnox/releases/download/v1.54.0/fnox-aarch64-unknown-linux-gnu.tar.gz"
-url_api = "https://api.github.com/repos/jdx/fnox/releases/assets/903684077"
+url = "https://github.com/jdx/fnox/releases/download/v1.60.0/fnox-aarch64-unknown-linux-gnu.tar.gz"
+url_api = "https://api.github.com/repos/jdx/fnox/releases/assets/985809038"
 
 [tools."aqua:jdx/fnox"."platforms.linux-arm64-musl"]
-checksum = "sha256:f9db4d0b97629a67346fa90a634226697fed6bfd21e3e109aa691ca5af6be750"
+checksum = "sha256:cb7050166f976df44bf6b3e90b2dafdcdf3f0f718ace6f8f7f9d6ad8a732ac9d"
 checksum_source = "mise-versions"
-url = "https://github.com/jdx/fnox/releases/download/v1.54.0/fnox-aarch64-unknown-linux-musl.tar.gz"
-url_api = "https://api.github.com/repos/jdx/fnox/releases/assets/903684071"
+url = "https://github.com/jdx/fnox/releases/download/v1.60.0/fnox-aarch64-unknown-linux-musl.tar.gz"
+url_api = "https://api.github.com/repos/jdx/fnox/releases/assets/985809224"
 
 [tools."aqua:jdx/fnox"."platforms.linux-x64"]
-checksum = "sha256:ce30a18f373b16e6a5eff53641fe223863589b13a5b572c6e12872cc8d33f9ce"
+checksum = "sha256:14a355d75be2568a8a0f4da2c51c444124951a04e58ba1c8a96f4e04aa6b836f"
 checksum_source = "mise-versions"
-url = "https://github.com/jdx/fnox/releases/download/v1.54.0/fnox-x86_64-unknown-linux-gnu.tar.gz"
-url_api = "https://api.github.com/repos/jdx/fnox/releases/assets/903684275"
+url = "https://github.com/jdx/fnox/releases/download/v1.60.0/fnox-x86_64-unknown-linux-gnu.tar.gz"
+url_api = "https://api.github.com/repos/jdx/fnox/releases/assets/985815579"
 
 [tools."aqua:jdx/fnox"."platforms.linux-x64-musl"]
-checksum = "sha256:a43f2e75566d591cba240662b1a1c165d0f57183e1e87df696408b5e35b8f238"
+checksum = "sha256:d0b7257496e39692fbabb2b5716a8e59bae46e1a7c0776790a4977c83b7569f2"
 checksum_source = "mise-versions"
-url = "https://github.com/jdx/fnox/releases/download/v1.54.0/fnox-x86_64-unknown-linux-musl.tar.gz"
-url_api = "https://api.github.com/repos/jdx/fnox/releases/assets/903684308"
+url = "https://github.com/jdx/fnox/releases/download/v1.60.0/fnox-x86_64-unknown-linux-musl.tar.gz"
+url_api = "https://api.github.com/repos/jdx/fnox/releases/assets/985815764"
 
 [tools."aqua:jdx/fnox"."platforms.macos-arm64"]
-checksum = "sha256:6c15346867e441bf0e8cac2083e897b08c075f46ce9fb8162bad308e53b1521d"
+checksum = "sha256:069b60def7f42c9a34602f88e41e9b3a84df78fd4fb054b5278079e83ce41ac9"
 checksum_source = "mise-versions"
-url = "https://github.com/jdx/fnox/releases/download/v1.54.0/fnox-aarch64-apple-darwin.tar.gz"
-url_api = "https://api.github.com/repos/jdx/fnox/releases/assets/903684069"
+url = "https://github.com/jdx/fnox/releases/download/v1.60.0/fnox-aarch64-apple-darwin.tar.gz"
+url_api = "https://api.github.com/repos/jdx/fnox/releases/assets/985808766"
 
 [tools."aqua:jdx/fnox"."platforms.macos-x64"]
-checksum = "sha256:3bfcee57166cd195b4985ee1284ce63fb61559aac2f29620bfaff7cd9487b903"
+checksum = "sha256:9150d164915dc6cc906252792f15568b80125f45d96aa9ec7500736c4eb9f69e"
 checksum_source = "mise-versions"
-url = "https://github.com/jdx/fnox/releases/download/v1.54.0/fnox-x86_64-apple-darwin.tar.gz"
-url_api = "https://api.github.com/repos/jdx/fnox/releases/assets/903684253"
+url = "https://github.com/jdx/fnox/releases/download/v1.60.0/fnox-x86_64-apple-darwin.tar.gz"
+url_api = "https://api.github.com/repos/jdx/fnox/releases/assets/985814374"
 
 [tools."aqua:jdx/fnox"."platforms.windows-x64"]
-checksum = "sha256:f4cb992d97372db09c85be33f02484d576917ecd226abd87f7ab7bf2104ddbd8"
+checksum = "sha256:db671fb1c47dc5a84ef07c3707bde70f0e564741714228f39e3b231f06c6723b"
 checksum_source = "mise-versions"
-url = "https://github.com/jdx/fnox/releases/download/v1.54.0/fnox-x86_64-pc-windows-msvc.zip"
-url_api = "https://api.github.com/repos/jdx/fnox/releases/assets/903684255"
+url = "https://github.com/jdx/fnox/releases/download/v1.60.0/fnox-x86_64-pc-windows-msvc.zip"
+url_api = "https://api.github.com/repos/jdx/fnox/releases/assets/985814494"
